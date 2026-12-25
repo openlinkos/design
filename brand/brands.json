@@ -124,7 +124,7 @@
     "url": { "en": "https://livery.openlinkos.com/", "zh": "https://livery.openlinkos.com/" },
     "description": {
       "en": "The UI layer for projects written by coding agents",
-      "zh": "给编码 Agent 写的项目用的界面层"
+      "zh": "编码 Agent 所写项目的界面层"
     },
     "nav": ["projects"],
     "colors": {
