@@ -2,6 +2,29 @@
 
 Changes to `@openlinkos/vitepress-theme`, newest first. It shares its version with `@openlinkos/ui`; releases before 0.7.0 are described in the git history.
 
+## 0.8.0
+
+### Added
+
+- The Livery brand (`brand: 'livery'`): its favicons, app icons, web manifest, Open Graph image, README headers and brand kit, and Livery in the family menu and the footer, fourth among the open-source projects. Its colour is madder; its mark is the family ring with the same ring behind it in the accent, the next look it will wear.
+
+### Stable with this release
+
+What the release candidates 0.8.0-rc.1 to rc.3 brought is now the `latest` version. Coming from 0.7.1, a site gets:
+
+- the layer for agents, on by default: `llms.txt` and `llms-full.txt` in both languages, and every page as Markdown at its own address with `.md` appended;
+- the page actions on every doc page: copy as Markdown, open in Claude, open in ChatGPT;
+- the landing-page components at `@openlinkos/vitepress-theme/components`: `OlHero`, `OlSteps`, `OlCast`, `OlLogos` and `OlBand`;
+- the design tokens of `@openlinkos/ui` and `data-brand` on every page;
+- the LinkOS Status link at `status.linkos.io`.
+
+The entries below describe each of them.
+
+### Upgrading from 0.7.1
+
+- Remove `llms.txt`, `llms-full.txt`, `zh/llms.txt` and `zh/llms-full.txt` from the site's `public/`, or set `llms: false`; the build stops if both provide them.
+- `vue` 3.5 or later is a peer dependency. A site needs it only for the landing-page components.
+
 ## 0.8.0-rc.3
 
 ### Fixed

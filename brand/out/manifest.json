@@ -671,6 +671,118 @@
       "sha256": "a84fe8f8526f519f52dc2e3cf105645b82ea8a552b791ceddec4721cef8ad906"
     }
   ],
+  "livery": [
+    {
+      "file": "web/favicon.svg",
+      "bytes": 492,
+      "sha256": "4e2b4214dd659c0f89d4dcfc19af3ad4a464b1bae96f67dc19c1ccb3373e80ca"
+    },
+    {
+      "file": "web/favicon.ico",
+      "bytes": 2365,
+      "sha256": "d13dcee22bc56c767a7e30aea6468af5cbeff965ccc47420686c51eb9ed7bccd"
+    },
+    {
+      "file": "web/apple-touch-icon.png",
+      "bytes": 3132,
+      "sha256": "272be2942ca6e88c41426620f169b88500374c32d786d369498c73b08cdbf8bf"
+    },
+    {
+      "file": "web/icon-192.png",
+      "bytes": 4793,
+      "sha256": "dd501b610ea283d97c690513c4c77e38b2bdeb2e636e181ef974c5aefebf4be0"
+    },
+    {
+      "file": "web/icon-512.png",
+      "bytes": 13349,
+      "sha256": "833659bf69588fe2b7553fbd6af94b3ce2944dc03117ddd88c9cc373c949eeeb"
+    },
+    {
+      "file": "web/icon-maskable-512.png",
+      "bytes": 8755,
+      "sha256": "5b3ad26abd2a313549f400419e0298cbf29e3addc788925f951594f7f3e6c25c"
+    },
+    {
+      "file": "web/site.webmanifest",
+      "bytes": 474,
+      "sha256": "1ef8eb0cce2699a449a06786ded5aa29a1a48dc05c1f00e5f69b3b31e26c11a7"
+    },
+    {
+      "file": "web/og.png",
+      "bytes": 16246,
+      "sha256": "d89e3c655479674c6f081bf38936eff781d0fff5a47ba04cb93b856c66ed6835"
+    },
+    {
+      "file": "web/logo.svg",
+      "bytes": 361,
+      "sha256": "3f2c630567bb13b1314d1b16a1a9aac9a73b51fa54ca70f50e331da8fed0a482"
+    },
+    {
+      "file": "web/logo-dark.svg",
+      "bytes": 361,
+      "sha256": "1b4f8b1b22d03485dcf74673cc3b0257930f470f133e8483b124a189acbd34c2"
+    },
+    {
+      "file": "github/social-preview.png",
+      "bytes": 16994,
+      "sha256": "647a2fac96b2ae9f87855edb701d57afac87221e9fd5ecad566a1cb0f7fef41c"
+    },
+    {
+      "file": "github/avatar.png",
+      "bytes": 8877,
+      "sha256": "3130e439b5bd94a6d3c76ebd3effc484025488522a88663d5d944a0e6112a23f"
+    },
+    {
+      "file": "github/readme-light.svg",
+      "bytes": 669,
+      "sha256": "946cc4a1af753de63ba8b4272e776cd81eed29f6be814dfd39afd9099fa7a13d"
+    },
+    {
+      "file": "github/readme-dark.svg",
+      "bytes": 669,
+      "sha256": "15f8686c3d31f9292691a4278c3fb6f105f28d941d5344c0a468755dce78db72"
+    },
+    {
+      "file": "github/readme.svg",
+      "bytes": 759,
+      "sha256": "14a9598d27ea86b00dc6e1d4e50223adbceee40a8651e2769bac5ce3d746bea2"
+    },
+    {
+      "file": "kit/mark.svg",
+      "bytes": 361,
+      "sha256": "3f2c630567bb13b1314d1b16a1a9aac9a73b51fa54ca70f50e331da8fed0a482"
+    },
+    {
+      "file": "kit/mark-dark.svg",
+      "bytes": 361,
+      "sha256": "1b4f8b1b22d03485dcf74673cc3b0257930f470f133e8483b124a189acbd34c2"
+    },
+    {
+      "file": "kit/mark-black.svg",
+      "bytes": 361,
+      "sha256": "428e0b0934061eab10004ba9b68c9c836d52473e4280e6fb6e43392be4fd1885"
+    },
+    {
+      "file": "kit/mark-white.svg",
+      "bytes": 361,
+      "sha256": "ddfe2a6e7f3df3155d500f7077f14b08f4c1898013bc49d9c6044bab05520a7f"
+    },
+    {
+      "file": "kit/lockup.svg",
+      "bytes": 669,
+      "sha256": "946cc4a1af753de63ba8b4272e776cd81eed29f6be814dfd39afd9099fa7a13d"
+    },
+    {
+      "file": "kit/lockup-dark.svg",
+      "bytes": 669,
+      "sha256": "15f8686c3d31f9292691a4278c3fb6f105f28d941d5344c0a468755dce78db72"
+    },
+    {
+      "file": "kit/mark-1024.png",
+      "bytes": 31099,
+      "sha256": "dd2e864accd48ac96db4d1deb700d48fe493a44cb2daffd2eeb45493b7811a0c"
+    }
+  ],
   "agent": [
     {
       "file": "web/favicon.svg",

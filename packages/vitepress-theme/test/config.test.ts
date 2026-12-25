@@ -115,6 +115,7 @@ describe('defineOpenLinkOSConfig', () => {
             { text: 'LinkOS Mirrors', link: 'https://github.com/openlinkos/registry-mirrors' },
             { text: 'Origin', link: '/' },
             { text: 'Beacon', link: 'https://beacon.openlinkos.com/' },
+            { text: 'Livery', link: 'https://livery.openlinkos.com/' },
           ],
         },
         {
@@ -194,6 +195,7 @@ describe('defineOpenLinkOSConfig', () => {
       { text: 'LinkOS Mirrors', link: 'https://github.com/openlinkos/registry-mirrors' },
       { text: 'Origin', link: 'https://origin.openlinkos.com/' },
       { text: 'Beacon', link: '/' },
+      { text: 'Livery', link: 'https://livery.openlinkos.com/' },
     ]);
   });
 
@@ -415,7 +417,7 @@ describe('the Vite plugin', () => {
     expect(kit.get('brand/origin/kit/lockup.svg')?.type).toBe('image/svg+xml');
     expect(kit.has('brand/linkos-mirrors/github/social-preview.png')).toBe(true);
     expect(kit.get('brand/linkos-mirrors/github/readme.svg')?.type).toBe('image/svg+xml');
-    expect([...kit.keys()].filter((k) => k.startsWith('brand/'))).toHaveLength(7 * 22);
+    expect([...kit.keys()].filter((k) => k.startsWith('brand/'))).toHaveLength(8 * 22);
   });
 });
 

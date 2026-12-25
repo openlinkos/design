@@ -35,6 +35,7 @@ describe('brands.json', () => {
       'linkos-status',
       'origin',
       'beacon',
+      'livery',
       'agent',
     ]);
     for (const b of brands) {

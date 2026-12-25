@@ -52,6 +52,7 @@ describe('the footer', () => {
       'https://github.com/openlinkos/registry-mirrors',
       'https://origin.openlinkos.com/',
       'https://beacon.openlinkos.com/',
+      'https://livery.openlinkos.com/',
       'https://linkos.org/mirrors',
       'https://status.linkos.io/',
       'https://linkos.org/',
@@ -184,7 +185,7 @@ describe('the footer', () => {
 
   it('needs exactly one master brand', () => {
     const asMaster = (b: Brand): Brand => ({ ...b, tier: 'master' });
-    expect(() => masterBrand(brands.map(asMaster))).toThrow(/exactly one master brand, found 7/);
+    expect(() => masterBrand(brands.map(asMaster))).toThrow(/exactly one master brand, found 8/);
     expect(() => masterBrand(brands.filter((b) => b.tier !== 'master'))).toThrow(/found 0/);
   });
 });

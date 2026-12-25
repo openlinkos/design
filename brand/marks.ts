@@ -6,9 +6,10 @@
 
 import { beacon } from './beacon.ts';
 import { arc, circlePath } from './geometry.ts';
+import { livery } from './livery.ts';
 import { wordmark } from './wordmark.ts';
 
-export type MarkId = 'rings' | 'ring-dot' | 'beacon';
+export type MarkId = 'rings' | 'ring-dot' | 'beacon' | 'livery';
 
 /** A mark's geometry for a stroke width: SVG elements coloured by the classes above. */
 export type Draw = (stroke: number) => string;
@@ -46,6 +47,7 @@ export const marks: Record<MarkId, Draw> = {
   rings,
   'ring-dot': ringDot,
   beacon,
+  livery,
 };
 
 const draw = (m: MarkRef): Draw => (typeof m === 'string' ? marks[m] : m);

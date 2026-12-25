@@ -115,6 +115,27 @@
       "soft": { "light": "rgba(229, 89, 0, 0.14)", "dark": "rgba(255, 119, 40, 0.16)" }
     }
   },
+  "livery": {
+    "name": "Livery",
+    "tier": "product",
+    "parent": "openlinkos",
+    "mark": "livery",
+    "word": "Livery",
+    "url": { "en": "https://livery.openlinkos.com/", "zh": "https://livery.openlinkos.com/" },
+    "description": {
+      "en": "The UI layer for projects written by coding agents",
+      "zh": "给编码 Agent 写的项目用的界面层"
+    },
+    "nav": ["projects"],
+    "colors": {
+      "mark": { "light": "#ab0072", "dark": "#e552a5" },
+      "brand": {
+        "light": ["#ab0072", "#c4168a", "#ab0072"],
+        "dark": ["#e552a5", "#d6409a", "#ab0072"]
+      },
+      "soft": { "light": "rgba(171, 0, 114, 0.14)", "dark": "rgba(229, 82, 165, 0.16)" }
+    }
+  },
   "agent": {
     "name": "OpenLinkOS Agent",
     "tier": "product",

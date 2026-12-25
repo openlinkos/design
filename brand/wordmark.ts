@@ -7,6 +7,9 @@ import { arc, line, polyline, round } from './geometry.ts';
 const X = 11;
 const H = 15;
 const R = X / 2;
+/** Descender, and the width of the two diagonals of v and y. */
+const D = 5;
+const V = 9.5;
 
 /** Counter-clockwise arc (decreasing angle) from a0 to a1. */
 const arcCcw = (cx: number, cy: number, r: number, a0: number, a1: number): string => {
@@ -101,6 +104,20 @@ const glyphs: Record<string, Glyph> = {
     width: X,
     draw: (o) =>
       circle(o + R, -R, R) + line(o + X, -X, o + X, 0) + arc(o + X - 4.5, 0, 4.5, 0, 160),
+  },
+  // Two straight strokes; the y carries its right one on, down to the descender.
+  v: {
+    width: V,
+    draw: (o) =>
+      polyline([
+        [o, -X],
+        [o + V / 2, 0],
+        [o + V, -X],
+      ]),
+  },
+  y: {
+    width: V,
+    draw: (o) => line(o, -X, o + V / 2, 0) + line(o + V, -X, o + V / 2 - (V / 2 / X) * D, D),
   },
   M: {
     width: 13,

@@ -14,9 +14,10 @@ Every brand is an entry in [`brand/brands.json`](brand/brands.json), the single 
 | `linkos-status` | LinkOS Status | service | interlocked rings | green |
 | `origin` | Origin | product | ring and centre point | indigo |
 | `beacon` | Beacon | product | its own (see below) | orange |
+| `livery` | Livery | product | its own (see below) | madder |
 | `agent` | OpenLinkOS Agent | product | interlocked rings | violet |
 
-The open-source projects are LinkOS Mirrors (its code: registry-mirrors, registry-mirrors-caddy and registry-mirrors-relay), Origin and Beacon; the free public services are LinkOS Mirrors and LinkOS Status. OpenLinkOS Agent was an experiment: it keeps its entry and its files, which its README uses, but is not listed.
+The open-source projects are LinkOS Mirrors (its code: registry-mirrors, registry-mirrors-caddy and registry-mirrors-relay), Origin, Beacon and Livery; the free public services are LinkOS Mirrors and LinkOS Status. OpenLinkOS Agent was an experiment: it keeps its entry and its files, which its README uses, but is not listed.
 
 LinkOS is the organization, at linkos.io. OpenLinkOS is its brand for open-source projects, at openlinkos.com, and the LinkOS services, listed at linkos.org, are its free public services. Every brand shares one visual system; the tier shows in the accent colour and the wordmark, not in a different mark. Exactly one brand is the master: the theme names the family menu and the footer's copyright after it and links to its pages.
 
@@ -29,8 +30,9 @@ An entry holds the name, tier and parent, the mark, the wordmark and an optional
 - **Interlocked rings.** Two rings of radius 10, centres 14 apart. Each passes under the other once: the left ring at the upper crossing, the right ring at the lower one. The gap where a ring passes under is the stroke width plus 1.25 units on each side.
 - **Ring and centre point.** A ring of radius 15 around a solid point of radius 5 (6 in the small variant).
 - **Beacon.** Its own mark, in [`brand/beacon.ts`](brand/beacon.ts), which documents its construction: the family ring opened at the top and the bottom, two arcs of 100 degrees on either side, around the fire (the accent point): the signal a beacon tower sends both ways along the wall.
+- **Livery.** Its own mark, in [`brand/livery.ts`](brand/livery.ts), which documents its construction: the family ring in ink and, behind it, the same ring in the accent, 11 units to the right, of which only what shows is drawn. The arc keeps 3 units clear of the ring in front (3.5 in the small variant, so that the two stay separate at 16 px).
 - **Wordmark.** A monoline alphabet drawn as paths in [`brand/wordmark.ts`](brand/wordmark.ts) (x-height 11, cap height 15, descender 5, stroke 2.6 font units). In a lockup the wordmark is scaled by 1.45 so its stroke matches the mark, sits 13 units to the right of the mark, and the descriptor follows 8 units after the name. Brand names are always set in Latin letters, in every language.
-- **Colour.** The left ring (or the ring around the origin, or the lines of Beacon's mark) is ink; the accent is the brand colour (Beacon's fire). Ink is `#0f172a` on light backgrounds and `#e2e8f0` on dark ones. App icons and cards use the ink tile `#0f172a` with the dark colourway.
+- **Colour.** The left ring (or the ring around the origin, the lines of Beacon's mark, or the front ring of Livery's) is ink; the accent is the brand colour (Beacon's fire, Livery's next coat). Ink is `#0f172a` on light backgrounds and `#e2e8f0` on dark ones. App icons and cards use the ink tile `#0f172a` with the dark colourway.
 - **Paths only.** Marks contain no text, filters, external references, embedded fonts or inline colours; colours come from the classes `ink`, `accent`, `ink-f` and `accent-f`, so one geometry renders every colourway. The tests enforce this.
 
 Contrast rules, also enforced by the tests: the mark accent reaches 3:1 against the page, brand-1 (text and links) reaches 4.5:1 on light and dark pages, and white text on brand-3 (solid buttons) reaches 4.5:1.
@@ -53,7 +55,7 @@ Sites do not copy these files: `@openlinkos/vitepress-theme` ships them and writ
 
 ## Changing the brand
 
-1. Edit `brand/brands.json`, `brand/marks.ts`, `brand/beacon.ts` or `brand/wordmark.ts`.
+1. Edit `brand/brands.json`, `brand/marks.ts`, `brand/beacon.ts`, `brand/livery.ts` or `brand/wordmark.ts`.
 2. Run `pnpm gen`, look at the result, and run `pnpm test`.
 3. Commit the source change together with the regenerated `brand/out/`.
 
@@ -63,4 +65,4 @@ Every brand's solid accent (`brand[2]` for each mode) also seeds its 12-step acc
 
 ## How the marks were chosen
 
-The marks were chosen in October 2026 after twelve rounds of concepts. Every candidate was screened with a reverse image search, and the bar was set at "not confusable with an existing mark in software or AI": simple geometric marks always have look-alikes somewhere, so a perfectly unique simple mark is not achievable. Several attractive motifs were ruled out because existing software marks were too close: an open hexagon with a dot, a cube inside a hexagon, interlocked rounded squares (the generic link icon) and an open ring with a node. Two interlocked rings are a common motif rather than anyone's distinctive mark, and the ring with a centre point is a generic bullseye; neither should be registered as a trademark without a formal search. The names and wordmarks carry the brand.
+The first marks were chosen in October 2026 after twelve rounds of concepts. Every candidate was screened with a reverse image search, and the bar was set at "not confusable with an existing mark in software or AI": simple geometric marks always have look-alikes somewhere, so a perfectly unique simple mark is not achievable. Several attractive motifs were ruled out because existing software marks were too close: an open hexagon with a dot, a cube inside a hexagon, interlocked rounded squares (the generic link icon) and an open ring with a node. Two interlocked rings are a common motif rather than anyone's distinctive mark, and the ring with a centre point is a generic bullseye; neither should be registered as a trademark without a formal search. The names and wordmarks carry the brand.

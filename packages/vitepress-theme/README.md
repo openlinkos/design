@@ -60,7 +60,7 @@ export default defineOpenLinkOSConfig({
 
 | Option | |
 | --- | --- |
-| `brand` | The brand id from `brands.json`: `openlinkos`, `origin`, `agent`, `beacon`, `linkos`, `linkos-mirrors` or `linkos-status`. |
+| `brand` | The brand id from `brands.json`: `openlinkos`, `origin`, `agent`, `beacon`, `livery`, `linkos`, `linkos-mirrors` or `linkos-status`. |
 | `hostname` | The site's origin, such as `https://origin.openlinkos.com`. Used for canonical URLs, Open Graph, the sitemap and `robots.txt`. |
 | `brandKit` | Publish every brand's web, GitHub and kit files under `/brand/<id>/` (for openlinkos.com). Markdown can then show them, as in `![](/brand/origin/kit/lockup.svg)`. |
 | `cookieDomain` | The domain that shares the language preference across sites. Defaults to the last two labels of `hostname` (`openlinkos.com`); `false` keeps it to one host. |
