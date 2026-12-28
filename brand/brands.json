@@ -121,10 +121,10 @@
     "parent": "openlinkos",
     "mark": "livery",
     "word": "Livery",
-    "url": { "en": "https://livery.openlinkos.com/", "zh": "https://livery.openlinkos.com/" },
+    "url": { "en": "https://livery.openlinkos.com/", "zh": "https://livery.openlinkos.com/zh/" },
     "description": {
-      "en": "The UI layer for projects written by coding agents",
-      "zh": "编码 Agent 所写项目的界面层"
+      "en": "Agent-native UI infrastructure for products that agents write",
+      "zh": "Agent 原生界面基础设施，用于由 Agent 编写的产品"
     },
     "nav": ["projects"],
     "colors": {
